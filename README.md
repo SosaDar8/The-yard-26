@@ -26,6 +26,9 @@ python3 -m http.server 8000
 
 Then visit http://localhost:8000.
 
+## Add to your iPhone home screen
+Open the GitHub Pages link in Safari, tap **Share → Add to Home Screen**. It launches full screen with the game logo as its icon.
+
 ## Feedback
 In the game, open **★ MENU → Send feedback**, copy the report and open an issue here or comment on the itch page.
 
